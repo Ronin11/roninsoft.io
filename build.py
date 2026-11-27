@@ -4,8 +4,8 @@ import os
 here = os.path.dirname(os.path.abspath(__file__))
 rd = lambda n: open(os.path.join(here, n)).read()
 parts = {"HEAD": rd("_head.html"), "HEADER": rd("_header.html"), "FOOTER": rd("_footer.html")}
-pages = {"src_index.html": "index.html", "src_hexbound.html": "hexbound/index.html",
-         "src_privacy.html": "hexbound/privacy/index.html", "src_support.html": "support/index.html"}
+pages = {"src_index.html": "index.html", "src_warlords-road.html": "warlords-road/index.html",
+         "src_privacy.html": "warlords-road/privacy/index.html", "src_support.html": "support/index.html"}
 for src, out in pages.items():
     html = rd(src)
     for k, v in parts.items():
